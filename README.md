@@ -91,14 +91,6 @@ $$
 
 In these cases, unrestricted colourings improve on the common-order flag-stream model by a factor of order $(\log\log t)^S$.
 
-## Methods and keywords
-
-The proofs use entropy arguments, finite projective geometry, point-hyperplane incidence estimates, independent-set counting, and ordered flag streams. The multicolour argument coordinates selection and exposure across colours; the converse bounds analyze subgeometries and common independent sets.
-
-**Keywords:** Ramsey theory; off-diagonal Ramsey numbers; asymmetric Ramsey numbers; two-colour Ramsey numbers; multicolour Ramsey numbers; multicolor Ramsey numbers; Ramsey lower bounds; logarithmic exponents; iterated logarithms; extremal combinatorics; finite geometry; projective flag streams; entropy methods; incidence geometry; independent sets.
-
-All logarithms are natural. Asymptotic statements hold with the clique parameters fixed; implicit constants may depend on those parameters.
-
 ## Citation
 
 Please cite the relevant manuscript when using its results. The following BibTeX entries link to the papers in this repository.
@@ -124,9 +116,3 @@ Please cite the relevant manuscript when using its results. The following BibTeX
 ## Declaration of generative AI use
 
 The author's use of ChatGPT in developing the proofs, checking arguments, and improving the exposition is disclosed in [the AI declaration](AI%20Declaration.md), which applies to both manuscripts.
-
-## Copyright and permissions
-
-Copyright © 2026 SYnThesis-416. All rights reserved.
-
-No additional license to reproduce, redistribute, or adapt the manuscripts is granted by this repository. Uses permitted by applicable law and GitHub's Terms of Service are unaffected.
