@@ -6,10 +6,10 @@ The papers study both two-colour and multicolour (multicolor) Ramsey problems. T
 
 ## Papers
 
-| Paper | PDF | Main topics |
-| --- | --- | --- |
-| **Improved lower bounds for off-diagonal Ramsey numbers and the limits of projective flag streams** | [Read the paper](Off-Diagonal-Ramsey.pdf) | Two-colour lower bounds; entropy and incidence estimates; optimal order within the projective flag-stream model |
-| **Sharp Logarithmic Exponents for Multicolour Off-Diagonal Ramsey Numbers** | [Read the paper](Multicolour-Ramsey.pdf) | Multicolour lower bounds; sharp logarithmic exponents; common-order flag streams; triangle and four-clique targets |
+| Paper | PDF |
+| --- | --- |
+| **Improved lower bounds for off-diagonal Ramsey numbers and the limits of projective flag streams** | [Read the paper](Off-Diagonal-Ramsey.pdf) |
+| **Sharp Logarithmic Exponents for Multicolour Off-Diagonal Ramsey Numbers** | [Read the paper](Multicolour-Ramsey.pdf) |
 
 The statements below summarize the manuscripts. Full proofs, hypotheses, and references are provided in the PDFs.
 
@@ -19,15 +19,13 @@ The Ramsey number $r(m,n)$ is the least integer $N$ such that every graph on $N$
 
 ### Improved lower bound
 
-For every fixed integer $m\geq 4$, there is a constant $c_m>0$ such that, for all sufficiently large $n$,
+We prove that for every fixed integer $m\geq 4$, there is a constant $c_m>0$ such that, for all sufficiently large $n$,
 
 $$
 r(m,n)\geq c_m\frac{n^{m-1}}{(\log n)^{m-2}(\log\log n)^{m-2}}.
 $$
 
-For $m\geq 5$, this replaces the extra denominator factor $(\log n)^\varepsilon$ in the earlier bounds discussed in the paper, for each fixed $\varepsilon>0$, with $(\log\log n)^{m-2}$. The argument adapts the precision of incidence estimates to local entropy deficits and controls cumulative losses across rounds.
-
-The construction also gives the displayed bound directly for $m=4$.
+For $m\geq 5$, this replaces the extra denominator factor $(\log n)^\varepsilon$ in the earlier bounds, for each fixed $\varepsilon>0$, with $(\log\log n)^{m-2}$. The argument adapts the precision of incidence estimates to local entropy deficits and controls cumulative losses across rounds.
 
 ### Optimal order within the flag-stream model
 
@@ -40,10 +38,10 @@ $$
 Let $F_m(n)$ be the largest order of such a graph with independence number less than $n$, allowing arbitrary finite fields, repeated flags, and arbitrary orderings. For fixed $m\geq 4$, the paper establishes
 
 $$
-F_m(n)=\Theta_m\!\left(\frac{n^{m-1}}{(\log n\,\log\log n)^{m-2}}\right).
+F_m(n)=\Theta_m\left(\frac{n^{m-1}}{(\log n\,\log\log n)^{m-2}}\right).
 $$
 
-Thus the iterated-logarithm loss is unavoidable within this construction. This upper bound concerns $F_m(n)$; it does not give the same upper bound for unrestricted $r(m,n)$.
+Thus the iterated-logarithm loss is unavoidable within this construction. In particular, the most widely considered ordered flag-stream model construction cannot attain the order $\Theta_m\left(n^{m-1}/(\log n)^{m-2}\right)$.
 
 ## 2. Multicolour off-diagonal Ramsey numbers
 
@@ -57,19 +55,19 @@ $$
 
 ### Lower bound and sharp logarithmic exponent
 
-For all sufficiently large $t$,
+We prove that for all sufficiently large $t$,
 
 $$
 r(s_1,\ldots,s_k,t)\geq c_{\mathbf{s}}\frac{t^{S+1}}{(\log t)^S(\log\log t)^S}.
 $$
 
-Together with the upper bound of He and Wigderson cited in the paper, this yields
+Together with the upper bound established by He and Wigderson, this yields
 
 $$
 r(s_1,\ldots,s_k,t)=\frac{t^{S+1}}{(\log t)^{S+o(1)}}\qquad(t\to\infty).
 $$
 
-The logarithmic exponent is therefore $S$. For general fixed tuples, the displayed lower bound and the cited upper bound remain separated by a factor of order $(\log\log t)^S$.
+This generalises the preceding two-colour result and improves upon the previous lower bound with a logarithmic exponent of $2S$.
 
 ### Optimal order for common-order flag streams
 
@@ -78,7 +76,7 @@ In the multicolour construction, each position carries one projective flag per c
 Allowing arbitrary finite fields in each coordinate and repeated flags, the paper establishes
 
 $$
-F_{\mathbf{s}}(t)=\Theta_{\mathbf{s}}\!\left(\frac{t^{S+1}}{(\log t\,\log\log t)^S}\right).
+F_{\mathbf{s}}(t)=\Theta_{\mathbf{s}}\left(\frac{t^{S+1}}{(\log t\,\log\log t)^S}\right).
 $$
 
 ### Triangle and four-clique targets
@@ -86,7 +84,7 @@ $$
 When every $s_i\in\{3,4\}$, the paper combines Shangguan's independent-set count with the random maps and upper bound of He and Wigderson to obtain
 
 $$
-r(s_1,\ldots,s_k,t)=\Theta_{\mathbf{s}}\!\left(\frac{t^{S+1}}{(\log t)^S}\right).
+r(s_1,\ldots,s_k,t)=\Theta_{\mathbf{s}}\left(\frac{t^{S+1}}{(\log t)^S}\right).
 $$
 
 In these cases, unrestricted colourings improve on the common-order flag-stream model by a factor of order $(\log\log t)^S$.
