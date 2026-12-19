@@ -114,3 +114,27 @@ Please cite the relevant manuscript when using its results. The following BibTeX
 ## Declaration of generative AI use
 
 The author's use of ChatGPT in developing the proofs, checking arguments, and improving the exposition is disclosed in [the AI declaration](AI%20Declaration.md), which applies to both manuscripts.
+## Related work
+
+After submitting the manuscripts, we became aware of an earlier
+manuscript by LittleProposition,
+[*Common independent sets in graphs with different forbidden cliques*](https://github.com/LittleProposition/mixed-off-diagonal-ramsey),
+which overlaps with our work to some extent.
+
+In that manuscript, it is shown that, for arbitrary fixed clique sizes
+$s_1,\ldots,s_k\geq 3$ and every $\varepsilon>0$,
+
+$$
+r(s_1,\ldots,s_k,t)\geq
+c_{\mathbf{s},\varepsilon}
+\frac{t^{S+1}}{(\log t)^{S+\varepsilon}},
+\qquad S=\sum_{i=1}^{k}(s_i-2).
+$$
+
+This yields the same sharp logarithmic exponent as in our multicolour
+manuscript. Our result strengthens this lower bound by replacing the
+additional factor $(\log t)^\varepsilon$ in the denominator with
+$(\log\log t)^S$.
+
+Our results were obtained independently. We thank LittleProposition
+for bringing this related work to our attention.
